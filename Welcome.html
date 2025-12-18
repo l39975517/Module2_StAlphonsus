@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Welcome</title>
+        <link rel="stylesheet" type="text/css" href="styles.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="CSS/Welcome.CSS">
+    </head>
+</html>
+<body>
+    <nav class="navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#" style="color: #000000; font-size: 30px;">
+                <img src="Images/logo.png" alt="Academy of Knowledge Logo" width="200" height="160">
+                St Alphonsus Primary School
+            </a>
+        </div> <!-- Navbar ^^ -->
+    </nav>
+    <div class="row">
+        <p>Please click below to sign in!</p>
+    </div>
+    <div class="row">
+        <div class="col-4">
+            <a href="SignIns/parent_login.php">
+                <button class="btn btn-light">Parent</button> <!-- Sign In buttons -->
+            </a>
+        </div>
+        <div class="col-4">
+            <a href="SignIns/staff_login.php">
+                <button class="btn btn-light">Staff</button>
+            </a>
+        </div>
+        <div class="col-4">
+            <a href="SignIns/student_login.php">
+                <button class="btn btn-light">Student</button>
+            </a>
+        </div>
+    </div>
+    <br>
+    <div class="row">
+        <h3>Looking for more information?</h3>
+        <h4>Check out below for more details</h4> <!-- Plain text -->
+        <div class="col-6">
+            <h5>About Us</h5>
+            <p>
+                Academy of Knowledge High School is a prestigious institution located in the heart of England.
+                Established in 1950, we have a long history of academic excellence and a commitment to fostering a supportive and inclusive learning environment.
+                Our dedicated staff and state-of-the-art facilities ensure that our students receive the best education possible.
+                We offer a wide range of extracurricular activities, from sports to arts, to help our students develop their talents and interests.
+            </p>
+        </div>
+        <div class="col-6">
+            <h5>Why Choose Us?</h5>
+            <p>
+                We are one of the best high schools in the entirety of england.
+                But dont take our word for it, check <a href="https://reports.ofsted.gov.uk/" style="color: #000080;"> <!-- embedded link -->OFSTED's latest rating of us!</a>
+                With constant excellent ratings, we pride ourselves on our dedication to providing the best education possible.
+                We also pride ourselves on our student satisfaction rates, with over 95% of our students reporting they are happy with their experience here.
+                <br>If you would like to apply, please click the button below to begin the application process.
+            </p>
+            <a href ="RegisteringForms/ApplicantRegister.php"><button class="btn btn-light">Apply Now!</button></a> <!-- Applicant registration button -->
+    </div>
+</body>

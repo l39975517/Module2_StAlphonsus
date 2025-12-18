@@ -1,0 +1,17 @@
+body {
+    background-color: #048A81; 
+    color: black;
+}
+.btn {
+    background-color: #8A89C0;
+    color: black;
+    font-size: 20px;
+    padding: 10px;
+    margin: 20px auto;
+    cursor: pointer;
+    border: black solid 2px;
+}
+label {
+    color: black;
+}
+/* sets the background color and text color for the body and buttons */

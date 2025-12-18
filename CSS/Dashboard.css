@@ -1,0 +1,31 @@
+body {
+    background-color: #048A81;
+    color: black;
+}
+p, h1, h2, h3, h4, h5, h6 {
+    color: black;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+.btn {
+    background-color: #8A89C0;
+    color: black;
+    font-size: 20px;
+    padding: 10px;
+    margin: 20px 10px;
+    cursor: pointer;
+    border: black solid 2px;
+    display: inline-block;
+    width: fit-content;
+}
+.row {
+    margin-top: 20px;
+    text-align: center;
+    
+}
+.dashboard-buttons {
+    text-align: center;
+}
+/* styles for the dashboard layout and buttons 
+Applies formatting and sizing to buttons and text elements
+*/

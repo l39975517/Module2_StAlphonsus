@@ -1,0 +1,26 @@
+body {
+    background-color: #048A81;
+    color: black;
+}
+.btn {
+    background-color: #8A89C0;
+    color: black;
+    border: black solid 2px;
+    font-size: 20px;
+    margin: 20px auto;
+    cursor: pointer;
+}
+label {
+    color: black;
+}
+#AdminButton {
+    background-color: #54C6EB;
+    color: black;
+    border: black solid 2px;
+    width: 300px;
+    font-size: 20px;
+    padding: 10px;
+    margin: 20px auto;
+    cursor: pointer;
+}
+/* sets the background color and text color for the body and buttons */
